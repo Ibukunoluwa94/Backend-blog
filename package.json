@@ -1,0 +1,30 @@
+{
+  "name": "blog-backend",
+  "version": "1.0.0",
+  "description": "Blog",
+  "homepage": "https://github.com/Ibukunoluwa94/Backend-blog#readme",
+  "bugs": {
+    "url": "https://github.com/Ibukunoluwa94/Backend-blog/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ibukunoluwa94/Backend-blog.git"
+  },
+  "license": "ISC",
+  "author": "Debby",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
